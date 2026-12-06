@@ -1,6 +1,6 @@
 mod rolta;
-use crate::a::*;
+use crate::rolta::*;
 
 fn main() {
-    println!("Hello, world!");
+    lexer("test.rl");
 }

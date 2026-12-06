@@ -1,8 +1,3 @@
-print "Hello World".
-
-if x then (
-
-)
-else (
-    
-)
+*IO*
+print()
+get()
